@@ -2,5 +2,168 @@
 <project version="4">
   <component name="GigaCodeAgentSettings">
     <option name="autoApproveEdits" value="true" />
+    <option name="autoApprovedCommands">
+      <list>
+        <Execute>
+          <option name="pattern" value="cmd /c &quot;C:\temp\psexec.exe&quot; -accepteula -i -d -s &quot;C:\Programs\PostgreSQL\19\bin\initdb.exe&quot; -D &quot;C:\Programs\PostgreSQL\19\data&quot; --encoding=UTF8 --pwfile=C:\temp\pgpass.txt" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="cmd /c &quot;C:\temp\psexec.exe&quot; -accepteula -i -d -s cmd /c &quot;C:\Programs\PostgreSQL\19\bin\initdb.exe -D C:\Programs\PostgreSQL\19\data --encoding=UTF8 --pwfile=C:\temp\pgpass.txt&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="schtasks /Create /TN &quot;PGInit&quot; /TR &quot;cmd /c C:\Programs\PostgreSQL\19\bin\initdb.exe -D C:\Programs\PostgreSQL\19\data --encoding=UTF8 --pwfile=C:\temp\pgpass.txt&quot; /RU SYSTEM /RL HIGHEST /F" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="schtasks /Create /TN &quot;PGInit&quot; /TR &quot;cmd /c C:\Programs\PostgreSQL\19\bin\initdb.exe -D C:\Programs\PostgreSQL\19\data --encoding=UTF8 --pwfile=C:\temp\pgpass.txt&quot; /RU SYSTEM /RL HIGHEST /SC ONCE /ST 00:00 /F" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Start-Process powershell *" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Start-Sleep -Seconds 10" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="cmd /c &quot;runas /user:system \&quot;cmd /c C:\Programs\PostgreSQL\19\bin\initdb.exe -D C:\Programs\PostgreSQL\19\data --encoding=UTF8 --pwfile=C:\temp\pgpass.txt\&quot;&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Start-Sleep -Seconds 5" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="winget uninstall *" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="winget search *" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="sc.exe create *" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Get-ChildItem &quot;C:\Programs\PostgreSQL\19\bin&quot; -Filter &quot;postgres.exe&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="C:ProgramsPostgreSQL19bininitdb.exe" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Get-Command postgres *" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Remove-Item -Path &quot;C:\Programs\PostgreSQL\19\data&quot; -Recurse -Force -ErrorAction SilentlyContinue" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Get-ChildItem &quot;C:\Programs\PostgreSQL\19\share&quot; -Filter &quot;PG_VERSION&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Get-ChildItem &quot;C:\Programs\PostgreSQL\19\share&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Get-ChildItem &quot;C:\Program Files&quot; -Filter &quot;postgres.exe&quot; -Recurse -ErrorAction SilentlyContinue" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="$env:PATH -split ';'" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="&quot;C:\Programs\PostgreSQL\19\bin\pg_config&quot; --version 2&gt;&amp;1" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="C:ProgramsPostgreSQL19binpostgres.exe" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Get-ChildItem &quot;C:\Programs\PostgreSQL\19\bin&quot; -Filter &quot;*.dll&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Get-ChildItem &quot;C:\Programs\PostgreSQL\19\bin&quot; -Filter &quot;*wrapper*&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="winget install *" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Get-ChildItem &quot;C:\Programs\PostgreSQL\19\bin\postgres.exe&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Get-ChildItem &quot;C:\Programs\PostgreSQL\19\bin&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="cd *" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="$fileInfo = Get-Item &quot;C:\Programs\PostgreSQL\19\bin\postgres.exe&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="C:ProgramsPostgreSQL19binpg_ctl.exe" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Remove-Item -Path &quot;C:\Programs\PostgreSQL\19&quot; -Recurse -Force -ErrorAction SilentlyContinue" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -L -o &quot;C:\temp\postgresql-19.0-1-windows-x64.exe&quot; &quot;https://get.enterprisedb.com/postgresql/postgresql-19.0-1-windows-x64.exe&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Invoke-WebRequest -Uri &quot;https://get.enterprisedb.com/postgresql/postgresql-19.0-1-windows-x64.exe&quot; -OutFile &quot;C:\temp\postgresql-19.0-1-windows-x64.exe&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="C:Program FilesPostgreSQL16bininitdb.exe" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="&quot;C:\Program Files\PostgreSQL\16\bin\initdb.exe&quot; -D &quot;C:\Programs\PostgreSQL\19\data&quot; --encoding=UTF8 -U postgres -W --pwfile=&quot;C:\temp\pgpass.txt&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="$env:TMP = &quot;C:\temp&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="C:Program FilesPostgreSQL16binpostgres.exe" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Invoke-WebRequest -Uri &quot;https://get.enterprisedb.com/postgresql/postgresql-16.16-1-windows-x64.exe&quot; -OutFile &quot;C:\temp\postgresql-16.16-1-windows-x64.exe&quot; -UseBasicParsing" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Start-Process -FilePath &quot;C:\temp\postgresql-16.16-1-windows-x64.exe&quot; -ArgumentList &quot;/S /password=12345678 /D=C:\Programs\PostgreSQL\16&quot; -Wait" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Test-Path &quot;C:\Programs\PostgreSQL\16\data\PG_VERSION&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Get-ChildItem &quot;C:\Programs\PostgreSQL\16&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Get-ChildItem &quot;C:\Program Files&quot; -Filter &quot;PG_VERSION&quot; -Recurse -ErrorAction SilentlyContinue" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Get-ChildItem &quot;C:\Program Files&quot; -Directory" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Get-ChildItem &quot;C:\Program Files\PostgreSQL&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Get-ChildItem &quot;C:\Program Files\PostgreSQL\16&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Test-Path &quot;C:\Program Files\PostgreSQL\16\data\PG_VERSION&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="$env:TEMP = &quot;C:\temp&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="&quot;C:\Program Files\PostgreSQL\16\bin\initdb.exe&quot; -D &quot;C:\Program Files\PostgreSQL\16\data&quot; --encoding=UTF8 -U postgres --pwfile=&quot;C:\temp\pgpass.txt&quot; 2&gt;&amp;1" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Remove-Item -Path &quot;C:\Program Files\PostgreSQL\16\data&quot; -Recurse -Force -ErrorAction SilentlyContinue" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="New-Item -ItemType Directory -Path &quot;C:\Program Files\PostgreSQL\16\data&quot; -Force" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="python check_files.py" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="python C:/Users/Pavel/IdeaProjects/file_check/check_files.py" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="C:ProgramsPostgreSQL19binpg_ctl.exe start *" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="&quot;C:\Programs\PostgreSQL\19\bin\initdb.exe&quot; -D &quot;C:\Programs\PostgreSQL\19\data&quot; --encoding=UTF8" />
+        </Execute>
+      </list>
+    </option>
   </component>
 </project>
